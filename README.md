@@ -40,6 +40,8 @@
 | Apple ID 转区完整教程 | https://haiwaiid.top/apple-id-region-change.html |
 | 购买/接手账号后必做的设置 | https://haiwaiid.top/apple-id-after-purchase.html |
 | 公用 id / 共享号 / 独享号区别 | https://haiwaiid.top/dedicated-vs-shared-apple-id.html |
+| Apple ID 双重认证怎么关闭（开关变灰/两周限制） | https://haiwaiid.top/apple-id-turn-off-2fa.html |
+| Telegram 换绑手机号完整步骤与失败原因 | https://haiwaiid.top/telegram-change-phone-number.html |
 
 ## ⚠️ 使用纪律（重要）
 
